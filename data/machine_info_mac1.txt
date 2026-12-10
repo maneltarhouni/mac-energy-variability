@@ -1,0 +1,25 @@
+﻿ProductName:		macOS
+ProductVersion:		15.5
+BuildVersion:		24F74
+Apple M4
+Now drawing from 'AC Power'
+Now drawing from 'AC Power'
+--- hardware ---
+      Model Name: MacBook Air
+      Model Identifier: Mac16,13
+      Chip: Apple M4
+      Total Number of Cores: 10 (4 performance and 6 efficiency)
+      Memory: 16 GB
+--- battery health ---
+          Cycle Count: 49
+          Condition: Normal
+          Maximum Capacity: 100 %
+--- display ---
+          Display Type: Built-in Liquid Retina Display
+          Resolution: 2880 x 1864 Retina
+--- settings ---
+ lowpowermode         0
+--- tools ---
+Python 3.13.7
+18.5
+Mer  9 déc 2026 15:38:41 CET
